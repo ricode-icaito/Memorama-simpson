@@ -1,7 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
 html, body {
   margin: 0;
   padding: 0;
-  min-height: 50vh;
+  min-height: 100vh;
   width: 100%;
 }
 
@@ -24,6 +28,7 @@ h2, h3 {
   text-align: center;
   color: #ec0f0f;
   margin-top: 20px;
+  padding: 0 10px;
 }
 
 .contenedor-logo {
@@ -42,9 +47,10 @@ h2, h3 {
 
 #memory_board {
   display: grid;
-	grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 10px;
   padding: 20px;
+  width: 95%;
   max-width: 1000px;
   margin: 20px auto;
   border: 2px solid #000;
@@ -52,19 +58,22 @@ h2, h3 {
 }
 
 #memory_board > div {
-  background: url("../img/donde.jpg");
-  background-size: cover; 
+  background-image: url("../img/donde.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   border: #fff 2px solid;
   border-radius: 10px;
-  height: 135px;
-  width: 135px;
-  aspect-ratio: 1/1;
+  width: 100%;
+  aspect-ratio: 1 / 1;
   cursor: pointer;
   transition: transform 0.1s ease;
 }
 
-#memory_board > div:hover {
-  transform: scale(1.05);
+@media (hover: hover) {
+  #memory_board > div:hover {
+    transform: scale(1.05);
+  }
 }
 
 @keyframes rebote {
@@ -87,21 +96,26 @@ h2, h3 {
 
   #memory_board {
     grid-template-columns: repeat(4, 1fr);
-    padding: 10px;
+    padding: 12px;
   }
 }
 
 @media (max-width: 600px) {
   h1 {
-    font-size: 2em;
+    font-size: 1.6em;
+  }
+
+  h2 {
+    font-size: 1.1em;
   }
 
   .logo-rebote {
-    width: 80px;
+    width: 70px;
   }
 
   #memory_board {
     grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
     padding: 10px;
   }
 }
