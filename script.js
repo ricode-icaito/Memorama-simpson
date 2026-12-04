@@ -67,8 +67,8 @@ const mezclar = (array) => {
 };
 
 const volver = () => {
-  document.getElementById(cartas_pares[1]).style.backgroundImage = "url('img/donde.jpg')";
-  document.getElementById(cartas_pares[3]).style.backgroundImage = "url('img/donde.jpg')";
+  document.getElementById(cartas_pares[1]).style.backgroundImage = "url('img/donde.png')";
+  document.getElementById(cartas_pares[3]).style.backgroundImage = "url('img/donde.png')";
   limpiar();
 };
 
