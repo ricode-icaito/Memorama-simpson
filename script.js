@@ -52,6 +52,7 @@ class Juego {
             board.style.backgroundSize = "cover";
             board.style.backgroundPosition = "center";
             document.getElementById("autor").innerHTML = "Desarrollador: icaito-ricode 05/2022";
+            document.getElementById("btn-reiniciar").style.display = "block";
           }
         } else {
           setTimeout(volver, 700);
@@ -82,3 +83,18 @@ const limpiar = () => {
 
 const juego = new Juego();
 juego.newBoard();
+
+const reiniciarJuego = () => {
+  const board = document.getElementById("memory_board");
+  cartas_pares.length = 0;
+  cartas_abiertas.length = 0;
+
+  document.getElementById("fin").innerHTML = "";
+  document.getElementById("autor").innerHTML = "";
+  document.getElementById("btn-reiniciar").style.display = "none";
+
+  // Restaura el grid original del tablero
+  board.removeAttribute("style");
+  juego.newBoard();
+};
+
