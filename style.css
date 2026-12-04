@@ -70,6 +70,29 @@ h2, h3 {
   transition: transform 0.1s ease;
 }
 
+.contenedor-boton {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+#btn-reiniciar {
+  display: none; /* Se muestra al ganar */
+  background-color: rgb(16, 223, 95);
+  color: #000;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  border: 2px solid #000;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+#btn-reiniciar:active {
+  transform: scale(0.95);
+}
+
 @media (hover: hover) {
   #memory_board > div:hover {
     transform: scale(1.05);
